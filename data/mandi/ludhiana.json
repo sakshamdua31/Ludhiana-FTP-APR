@@ -41770,9 +41770,33 @@
         "min_price": 1400,
         "max_price": 1400,
         "arrival_date": "2026-12-16"
+      },
+      {
+        "market": "Jagraon APMC",
+        "state": "Punjab",
+        "district": "Ludhiana",
+        "commodity": "Brinjal",
+        "variety": "Other",
+        "grade": "FAQ",
+        "modal_price": 1400,
+        "min_price": 1400,
+        "max_price": 1400,
+        "arrival_date": "2026-12-16"
       }
     ],
     "2026-12-17": [
+      {
+        "market": "Jagraon APMC",
+        "state": "Punjab",
+        "district": "Ludhiana",
+        "commodity": "Brinjal",
+        "variety": "Other",
+        "grade": "FAQ",
+        "modal_price": 1300,
+        "min_price": 1300,
+        "max_price": 1300,
+        "arrival_date": "2026-12-17"
+      },
       {
         "market": "Jagraon APMC",
         "state": "Punjab",
@@ -176420,7 +176444,7 @@
     "cotton": "Cotton",
     "rice": "Rice"
   },
-  "updated": "2026-12-20 07:11:25 IST",
+  "updated": "2026-12-20 22:44:54 IST",
   "source": "AGMARKNET via data.gov.in",
   "district": "Ludhiana",
   "state": "Punjab"
